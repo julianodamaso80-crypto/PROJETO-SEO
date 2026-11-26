@@ -64,7 +64,7 @@ export default async function ServicePage({
               letterSpacing: "0.1em",
               textTransform: "uppercase",
               color: "var(--accent)",
-              background: "rgba(232,113,43,0.12)",
+              background: "rgba(229,161,0,0.12)",
               padding: "6px 14px",
               borderRadius: "var(--radius-full)",
             }}

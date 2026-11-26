@@ -193,14 +193,9 @@ export default function UnidadesPage() {
             ou Bangu.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center mt-8">
-            <a
-              href="https://wa.me/5521992469772"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="btn-primary"
-            >
+            <Link href="/quiz" className="btn-primary">
               Agendar pelo WhatsApp
-            </a>
+            </Link>
             <Link href="/contato" className="btn-outline" style={{ color: "var(--white)", borderColor: "var(--white)" }}>
               Fale Conosco
             </Link>

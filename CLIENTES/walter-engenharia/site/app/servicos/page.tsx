@@ -11,7 +11,7 @@ const WA_LINK = "https://wa.me/5521999999999";
 export const metadata: Metadata = {
   title: "Nossos Serviços de Engenharia Civil no RJ",
   description:
-    "Conheça os 28 serviços de engenharia civil da WSSJ no Rio de Janeiro: construção, reformas, manutenção, instalações, revestimentos, infraestrutura e serviços técnicos. Solicite orçamento.",
+    "Conheça os 28 serviços de engenharia civil da WR Serviços no Rio de Janeiro: construção, reformas, manutenção, instalações, revestimentos, infraestrutura e serviços técnicos. Solicite orçamento.",
 };
 
 export default function ServicosPage() {
@@ -32,7 +32,7 @@ export default function ServicosPage() {
       >
         <div className="container" style={{ textAlign: "center" }}>
           <p className="eyebrow" style={{ justifyContent: "center" }}>
-            WSSJ Engenharia
+            WR Serviços
           </p>
           <h1
             style={{

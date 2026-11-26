@@ -3,7 +3,7 @@ import { Metadata } from "next";
 export const metadata: Metadata = {
   title: "Perguntas Frequentes",
   description:
-    "Tire suas dúvidas sobre serviços de engenharia civil, prazos, garantia, pagamento e acompanhamento técnico da WSSJ Engenharia no Rio de Janeiro.",
+    "Tire suas dúvidas sobre serviços de engenharia civil, prazos, garantia, pagamento e acompanhamento técnico da WR Serviços no Rio de Janeiro.",
 };
 
 const FAQ_ITEMS = [
@@ -20,7 +20,7 @@ const FAQ_ITEMS = [
   {
     question: "A empresa possui engenheiro responsável?",
     answer:
-      "Sim. A WSSJ Engenharia possui engenheiro civil registrado no CREA-RJ, que assina a Anotação de Responsabilidade Técnica (ART) de cada obra. Isso garante que todos os serviços são executados sob supervisão técnica qualificada, em conformidade com as normas da ABNT e com a legislação vigente. A ART é sua garantia de que a obra tem responsável técnico identificado.",
+      "Sim. A WR Serviços possui engenheiro civil registrado no CREA-RJ, que assina a Anotação de Responsabilidade Técnica (ART) de cada obra. Isso garante que todos os serviços são executados sob supervisão técnica qualificada, em conformidade com as normas da ABNT e com a legislação vigente. A ART é sua garantia de que a obra tem responsável técnico identificado.",
   },
   {
     question: "Vocês oferecem garantia do serviço?",
@@ -35,7 +35,7 @@ const FAQ_ITEMS = [
   {
     question: "A empresa possui referências ou obras realizadas?",
     answer:
-      "Sim. A WSSJ Engenharia possui um portfólio de obras realizadas em diversas regiões do Rio de Janeiro, incluindo reformas residenciais, comerciais, construções do zero e manutenção predial. Podemos fornecer contatos de clientes anteriores como referência, além de fotos e detalhes de obras concluídas. Estamos preparando nosso portfólio digital para que você possa visualizar nossos trabalhos online em breve.",
+      "Sim. A WR Serviços possui um portfólio de obras realizadas em diversas regiões do Rio de Janeiro, incluindo reformas residenciais, comerciais, construções do zero e manutenção predial. Podemos fornecer contatos de clientes anteriores como referência, além de fotos e detalhes de obras concluídas. Estamos preparando nosso portfólio digital para que você possa visualizar nossos trabalhos online em breve.",
   },
   {
     question: "Como funciona a forma de pagamento?",

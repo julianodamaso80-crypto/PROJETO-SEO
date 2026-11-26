@@ -3,7 +3,7 @@ import { Metadata } from "next";
 export const metadata: Metadata = {
   title: "Portfólio — Obras Realizadas",
   description:
-    "Confira as obras realizadas pela WSSJ Engenharia no Rio de Janeiro: construção, reformas residenciais e comerciais, manutenção predial e muito mais.",
+    "Confira as obras realizadas pela WR Serviços no Rio de Janeiro: construção, reformas residenciais e comerciais, manutenção predial e muito mais.",
 };
 
 const PLACEHOLDER_PROJECTS = [
@@ -46,7 +46,7 @@ export default function PortfolioPage() {
               margin: "0 auto",
             }}
           >
-            Conheça alguns dos projetos executados pela WSSJ Engenharia no Rio de
+            Conheça alguns dos projetos executados pela WR Serviços no Rio de
             Janeiro e região metropolitana.
           </p>
         </div>

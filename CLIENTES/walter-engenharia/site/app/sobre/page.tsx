@@ -1,9 +1,9 @@
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Sobre a WSSJ Engenharia",
+  title: "Sobre a WR Serviços",
   description:
-    "Conheça a WSSJ Engenharia: mais de 5 anos de experiência em construção civil, reformas e manutenção no Rio de Janeiro. Equipe técnica com credencial CREA.",
+    "Conheça a WR Serviços: mais de 5 anos de experiência em construção civil, reformas e manutenção no Rio de Janeiro. Equipe técnica com credencial CREA.",
 };
 
 const VALUES = [
@@ -69,7 +69,7 @@ export default function SobrePage() {
               lineHeight: 1.15,
             }}
           >
-            Sobre a WSSJ Engenharia
+            Sobre a WR Serviços
           </h1>
           <p
             style={{
@@ -100,7 +100,7 @@ export default function SobrePage() {
             Nossa História
           </h2>
           <p style={{ fontSize: "1.0625rem", lineHeight: 1.8, color: "var(--text-body)", marginBottom: 16 }}>
-            A <strong>WSSJ Serviços LTDA</strong> nasceu da paixão pela engenharia
+            A <strong>WR Serviços</strong> nasceu da paixão pela engenharia
             civil e da vontade de levar serviços técnicos de qualidade a todos os
             cantos do Rio de Janeiro. Fundada há mais de 5 anos, a empresa
             construiu uma trajetória sólida atuando em obras de construção,
@@ -113,7 +113,7 @@ export default function SobrePage() {
             engenheiro responsável e documentação em dia.
           </p>
           <p style={{ fontSize: "1.0625rem", lineHeight: 1.8, color: "var(--text-body)" }}>
-            Hoje, a WSSJ Engenharia é referência em engenharia civil no Rio de
+            Hoje, a WR Serviços é referência em engenharia civil no Rio de
             Janeiro, atendendo a Zona Sul, Zona Norte, Zona Oeste, Barra da
             Tijuca, Niterói e toda a região metropolitana. Nosso portfólio inclui
             reformas residenciais, reformas comerciais, construções do zero,
@@ -248,7 +248,7 @@ export default function SobrePage() {
         <div className="container">
           <div style={{ textAlign: "center", marginBottom: 48 }}>
             <span className="eyebrow" style={{ justifyContent: "center" }}>
-              Por Que Escolher a WSSJ
+              Por Que Escolher a WR Serviços
             </span>
             <h2
               style={{

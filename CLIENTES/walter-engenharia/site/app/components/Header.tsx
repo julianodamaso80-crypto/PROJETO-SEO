@@ -66,7 +66,7 @@ export default function Header() {
       style={{
         height: "var(--header-h)",
         background: "var(--navy)",
-        boxShadow: scrolled ? "0 2px 16px rgba(12,27,42,0.25)" : "none",
+        boxShadow: scrolled ? "0 2px 16px rgba(26,26,26,0.25)" : "none",
       }}
     >
       <div
@@ -74,19 +74,13 @@ export default function Header() {
         style={{ maxWidth: "var(--container)", padding: "0 var(--section-px)" }}
       >
         {/* Logo */}
-        <Link href="/" className="flex items-baseline gap-1 no-underline">
-          <span
-            className="text-xl font-extrabold tracking-tight"
-            style={{ color: "var(--accent)" }}
-          >
-            WSSJ
-          </span>
-          <span
-            className="text-sm font-light tracking-widest uppercase"
-            style={{ color: "var(--white)" }}
-          >
-            Engenharia
-          </span>
+        <Link href="/" className="flex items-center no-underline">
+          <img
+            src="/brand/logo.png"
+            alt="WR Serviços"
+            style={{ height: 60 }}
+            className="block"
+          />
         </Link>
 
         {/* Desktop nav */}

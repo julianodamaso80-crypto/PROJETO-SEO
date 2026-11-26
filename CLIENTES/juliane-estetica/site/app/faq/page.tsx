@@ -178,12 +178,7 @@ export default function FAQPage() {
             Fale diretamente com a equipe da JS Estetica Avancada pelo WhatsApp.
             Estamos prontas para te ajudar.
           </p>
-          <a
-            href="https://wa.me/5521992469772"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="btn-primary mt-8"
-          >
+          <a href="/quiz" className="btn-primary mt-8">
             Tirar Duvidas pelo WhatsApp
           </a>
         </div>

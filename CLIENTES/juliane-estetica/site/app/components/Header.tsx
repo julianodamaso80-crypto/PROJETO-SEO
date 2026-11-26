@@ -116,14 +116,12 @@ export default function Header() {
         </nav>
 
         {/* CTA desktop */}
-        <a
-          href="https://wa.me/5521992469772?text=Olá! Gostaria de agendar uma avaliação."
-          target="_blank"
-          rel="noopener noreferrer"
+        <Link
+          href="/quiz"
           className="btn-primary hidden lg:inline-flex text-sm"
         >
           Agendar Avaliação
-        </a>
+        </Link>
 
         {/* Mobile hamburger */}
         <button
@@ -189,14 +187,13 @@ export default function Header() {
               </Link>
             ))}
 
-            <a
-              href="https://wa.me/5521992469772?text=Olá! Gostaria de agendar uma avaliação."
-              target="_blank"
-              rel="noopener noreferrer"
+            <Link
+              href="/quiz"
+              onClick={() => setOpen(false)}
               className="btn-primary mt-6 text-center"
             >
               Agendar Avaliação
-            </a>
+            </Link>
           </nav>
         </div>
       )}

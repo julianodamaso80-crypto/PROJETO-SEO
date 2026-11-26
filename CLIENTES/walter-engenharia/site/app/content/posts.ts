@@ -31,7 +31,7 @@ export const blogPosts: BlogPost[] = [
     content: `
 <h2>Quanto Custa uma Reforma Residencial no Rio de Janeiro em 2026</h2>
 
-<p>Planejar uma reforma residencial no Rio de Janeiro exige conhecimento atualizado sobre custos de materiais, mão de obra e as particularidades do mercado carioca. Em 2026, o cenário apresenta variações significativas dependendo do tipo de reforma, da localização do imóvel e do padrão de acabamento desejado. Neste guia, a <strong>WSSJ Engenharia</strong> apresenta uma análise completa para você planejar seu investimento com segurança.</p>
+<p>Planejar uma reforma residencial no Rio de Janeiro exige conhecimento atualizado sobre custos de materiais, mão de obra e as particularidades do mercado carioca. Em 2026, o cenário apresenta variações significativas dependendo do tipo de reforma, da localização do imóvel e do padrão de acabamento desejado. Neste guia, a <strong>WR Serviços</strong> apresenta uma análise completa para você planejar seu investimento com segurança.</p>
 
 <h3>Tabela de Custos por m² — Reforma Residencial no RJ (2026)</h3>
 
@@ -97,9 +97,9 @@ export const blogPosts: BlogPost[] = [
 
 <h3>Quando Contratar uma Empresa de Engenharia</h3>
 
-<p>Reformas que envolvam mudança estrutural, ampliação ou alteração de fachada exigem <strong>Responsável Técnico (RT)</strong> registrado no CREA-RJ. Além da obrigação legal, contar com uma empresa de engenharia civil como a WSSJ Engenharia garante que a obra siga normas técnicas (especialmente a <strong>NBR 16280</strong>, que regulamenta reformas em edificações) e que o cronograma seja cumprido.</p>
+<p>Reformas que envolvam mudança estrutural, ampliação ou alteração de fachada exigem <strong>Responsável Técnico (RT)</strong> registrado no CREA-RJ. Além da obrigação legal, contar com uma empresa de engenharia civil como a WR Serviços garante que a obra siga normas técnicas (especialmente a <strong>NBR 16280</strong>, que regulamenta reformas em edificações) e que o cronograma seja cumprido.</p>
 
-<p>Se você está planejando uma reforma residencial no Rio de Janeiro e quer um orçamento detalhado e realista, entre em contato com a <strong>WSSJ Engenharia</strong>. Nossa equipe atua em toda a região metropolitana do RJ com transparência e compromisso técnico.</p>
+<p>Se você está planejando uma reforma residencial no Rio de Janeiro e quer um orçamento detalhado e realista, entre em contato com a <strong>WR Serviços</strong>. Nossa equipe atua em toda a região metropolitana do RJ com transparência e compromisso técnico.</p>
 `,
   },
 
@@ -182,7 +182,7 @@ export const blogPosts: BlogPost[] = [
 
 <h3>Por Que Contratar uma Empresa Especializada</h3>
 
-<p>Reformas de fachada exigem ART (Anotação de Responsabilidade Técnica), profissionais habilitados em trabalho em altura e conhecimento das normas técnicas da ABNT. A <strong>WSSJ Engenharia</strong> atua em reformas de fachada em todo o Rio de Janeiro, oferecendo desde o diagnóstico técnico até a execução completa com laudo final.</p>
+<p>Reformas de fachada exigem ART (Anotação de Responsabilidade Técnica), profissionais habilitados em trabalho em altura e conhecimento das normas técnicas da ABNT. A <strong>WR Serviços</strong> atua em reformas de fachada em todo o Rio de Janeiro, oferecendo desde o diagnóstico técnico até a execução completa com laudo final.</p>
 `,
   },
 
@@ -207,7 +207,7 @@ export const blogPosts: BlogPost[] = [
     content: `
 <h2>Reforma Comercial: Como Planejar Sem Parar as Operações</h2>
 
-<p>Reformar um ponto comercial é uma necessidade que surge periodicamente — seja para modernizar o espaço, adequar-se à legislação ou melhorar a experiência do cliente. O grande desafio é fazer isso <strong>sem interromper o faturamento</strong>. Com planejamento adequado, é totalmente possível reformar sem fechar as portas. Neste artigo, a <strong>WSSJ Engenharia</strong> compartilha estratégias testadas em obras comerciais no Rio de Janeiro.</p>
+<p>Reformar um ponto comercial é uma necessidade que surge periodicamente — seja para modernizar o espaço, adequar-se à legislação ou melhorar a experiência do cliente. O grande desafio é fazer isso <strong>sem interromper o faturamento</strong>. Com planejamento adequado, é totalmente possível reformar sem fechar as portas. Neste artigo, a <strong>WR Serviços</strong> compartilha estratégias testadas em obras comerciais no Rio de Janeiro.</p>
 
 <h3>Por Que Reformar Sem Parar</h3>
 
@@ -300,7 +300,7 @@ export const blogPosts: BlogPost[] = [
   </tbody>
 </table>
 
-<p>A <strong>WSSJ Engenharia</strong> é especializada em reformas comerciais no Rio de Janeiro, com experiência em faseamento de obra e entregas dentro do prazo. Solicite um orçamento e receba um cronograma personalizado para o seu negócio.</p>
+<p>A <strong>WR Serviços</strong> é especializada em reformas comerciais no Rio de Janeiro, com experiência em faseamento de obra e entregas dentro do prazo. Solicite um orçamento e receba um cronograma personalizado para o seu negócio.</p>
 `,
   },
 
@@ -411,7 +411,7 @@ export const blogPosts: BlogPost[] = [
 
 <p>O investimento em retrofit costuma variar entre <strong>R$ 2.500 e R$ 7.000 por m²</strong>, dependendo do escopo. Embora o valor seja superior ao de uma reforma convencional, o retorno se dá pela valorização do imóvel, redução de custos operacionais (energia, água, manutenção) e extensão significativa da vida útil da edificação.</p>
 
-<p>A <strong>WSSJ Engenharia</strong> realiza projetos de retrofit no Rio de Janeiro com equipe multidisciplinar, atuando desde o diagnóstico técnico até a entrega final. Consulte-nos para uma avaliação do potencial de modernização do seu edifício.</p>
+<p>A <strong>WR Serviços</strong> realiza projetos de retrofit no Rio de Janeiro com equipe multidisciplinar, atuando desde o diagnóstico técnico até a entrega final. Consulte-nos para uma avaliação do potencial de modernização do seu edifício.</p>
 `,
   },
 
@@ -436,7 +436,7 @@ export const blogPosts: BlogPost[] = [
     content: `
 <h2>10 Erros Mais Comuns em Reformas Residenciais (e Como Evitar)</h2>
 
-<p>Toda reforma tem potencial para ser estressante — mas a maioria dos problemas pode ser evitada com planejamento e informação. Depois de anos atuando em reformas residenciais no Rio de Janeiro, a equipe da <strong>WSSJ Engenharia</strong> compilou os erros mais frequentes que presenciamos (e que ajudamos nossos clientes a evitar).</p>
+<p>Toda reforma tem potencial para ser estressante — mas a maioria dos problemas pode ser evitada com planejamento e informação. Depois de anos atuando em reformas residenciais no Rio de Janeiro, a equipe da <strong>WR Serviços</strong> compilou os erros mais frequentes que presenciamos (e que ajudamos nossos clientes a evitar).</p>
 
 <h3>1. Começar Sem Projeto</h3>
 
@@ -486,7 +486,7 @@ export const blogPosts: BlogPost[] = [
 <h3>10. Não Contratar Empresa com Responsável Técnico</h3>
 
 <p>Reformas conduzidas sem responsável técnico (engenheiro ou arquiteto com ART/RRT) são irregulares perante a lei e podem gerar problemas sérios: desde a impossibilidade de obter habite-se atualizado até responsabilização civil em caso de acidentes.</p>
-<p><strong>Como evitar:</strong> Contrate uma empresa de engenharia registrada no CREA, como a <strong>WSSJ Engenharia</strong>, que emite ART para todos os serviços e garante conformidade técnica e legal.</p>
+<p><strong>Como evitar:</strong> Contrate uma empresa de engenharia registrada no CREA, como a <strong>WR Serviços</strong>, que emite ART para todos os serviços e garante conformidade técnica e legal.</p>
 
 <h3>Conclusão</h3>
 
@@ -584,7 +584,7 @@ export const blogPosts: BlogPost[] = [
 
 <p>Para um apartamento de 70 a 100 m² no Rio de Janeiro, a reforma completa (incluindo elétrica, hidráulica, revestimentos e acabamentos de padrão médio) custa entre <strong>R$ 120.000 e R$ 280.000</strong> em 2026. Reformas de alto padrão em bairros da Zona Sul podem ultrapassar R$ 400.000.</p>
 
-<p>A <strong>WSSJ Engenharia</strong> tem experiência consolidada em reformas de apartamentos antigos no Rio de Janeiro, com equipe técnica preparada para lidar com as particularidades de edifícios de época. Entre em contato para uma avaliação personalizada do seu imóvel.</p>
+<p>A <strong>WR Serviços</strong> tem experiência consolidada em reformas de apartamentos antigos no Rio de Janeiro, com equipe técnica preparada para lidar com as particularidades de edifícios de época. Entre em contato para uma avaliação personalizada do seu imóvel.</p>
 `,
   },
 
@@ -667,7 +667,7 @@ export const blogPosts: BlogPost[] = [
   <li>Apresente exemplos de prédios do mesmo bairro que já fizeram a reforma e os resultados obtidos.</li>
 </ul>
 
-<p>A <strong>WSSJ Engenharia</strong> oferece suporte completo para condomínios no Rio de Janeiro, incluindo elaboração de laudo técnico, projeto de reforma de fachada e apresentação em assembleia. Fale conosco para transformar a fachada do seu edifício e valorizar seu patrimônio.</p>
+<p>A <strong>WR Serviços</strong> oferece suporte completo para condomínios no Rio de Janeiro, incluindo elaboração de laudo técnico, projeto de reforma de fachada e apresentação em assembleia. Fale conosco para transformar a fachada do seu edifício e valorizar seu patrimônio.</p>
 `,
   },
 
@@ -692,7 +692,7 @@ export const blogPosts: BlogPost[] = [
     content: `
 <h2>Manutenção Preventiva vs Corretiva: Qual Escolher para Seu Imóvel</h2>
 
-<p>Todo imóvel precisa de manutenção — a questão é quando e como ela será feita. A diferença entre manutenção preventiva e corretiva pode significar economias de <strong>até 5 vezes no longo prazo</strong>. Neste artigo, a <strong>WSSJ Engenharia</strong> explica cada modalidade, compara custos e ajuda você a definir a melhor estratégia para seu imóvel no Rio de Janeiro.</p>
+<p>Todo imóvel precisa de manutenção — a questão é quando e como ela será feita. A diferença entre manutenção preventiva e corretiva pode significar economias de <strong>até 5 vezes no longo prazo</strong>. Neste artigo, a <strong>WR Serviços</strong> explica cada modalidade, compara custos e ajuda você a definir a melhor estratégia para seu imóvel no Rio de Janeiro.</p>
 
 <h3>O Que É Manutenção Preventiva</h3>
 
@@ -779,7 +779,7 @@ export const blogPosts: BlogPost[] = [
   <li><strong>Documente tudo:</strong> Mantenha um registro de todas as manutenções realizadas, com datas, serviços e custos.</li>
 </ul>
 
-<p>A <strong>WSSJ Engenharia</strong> oferece planos de manutenção preventiva para condomínios e empresas no Rio de Janeiro, com vistorias técnicas periódicas, relatórios detalhados e orçamento fixo mensal. Prevenir é sempre mais econômico do que remediar.</p>
+<p>A <strong>WR Serviços</strong> oferece planos de manutenção preventiva para condomínios e empresas no Rio de Janeiro, com vistorias técnicas periódicas, relatórios detalhados e orçamento fixo mensal. Prevenir é sempre mais econômico do que remediar.</p>
 `,
   },
 
@@ -804,7 +804,7 @@ export const blogPosts: BlogPost[] = [
     content: `
 <h2>Checklist de Manutenção Predial: 20 Itens Que Você Não Pode Ignorar</h2>
 
-<p>Manter um edifício em boas condições exige atenção contínua a dezenas de sistemas e componentes. Para facilitar a vida de síndicos e administradores, a <strong>WSSJ Engenharia</strong> elaborou este checklist com os 20 itens mais críticos de manutenção predial. Use-o como guia para programar suas inspeções e prevenir problemas.</p>
+<p>Manter um edifício em boas condições exige atenção contínua a dezenas de sistemas e componentes. Para facilitar a vida de síndicos e administradores, a <strong>WR Serviços</strong> elaborou este checklist com os 20 itens mais críticos de manutenção predial. Use-o como guia para programar suas inspeções e prevenir problemas.</p>
 
 <h3>Estrutura e Fachada</h3>
 
@@ -884,7 +884,7 @@ export const blogPosts: BlogPost[] = [
 
 <p>Transforme este checklist em um <strong>plano de manutenção anual</strong> com datas definidas para cada item. Registre todas as inspeções e serviços realizados em um livro de manutenção ou sistema digital. Isso não apenas preserva o patrimônio como protege juridicamente o síndico e o condomínio.</p>
 
-<p>A <strong>WSSJ Engenharia</strong> elabora e executa planos de manutenção predial completos para condomínios no Rio de Janeiro. Solicite uma avaliação do seu edifício.</p>
+<p>A <strong>WR Serviços</strong> elabora e executa planos de manutenção predial completos para condomínios no Rio de Janeiro. Solicite uma avaliação do seu edifício.</p>
 `,
   },
 
@@ -909,7 +909,7 @@ export const blogPosts: BlogPost[] = [
     content: `
 <h2>Manutenção Elétrica: Sinais de Que Sua Instalação Precisa de Atenção</h2>
 
-<p>Problemas elétricos são responsáveis por uma parcela significativa dos incêndios em edificações no Brasil. Segundo dados do Corpo de Bombeiros, <strong>cerca de 25% dos incêndios em residências</strong> têm origem em falhas na instalação elétrica. Saber identificar os sinais de alerta pode evitar tragédias e prejuízos financeiros. Confira o guia da <strong>WSSJ Engenharia</strong> sobre os principais sinais de que sua instalação elétrica precisa de manutenção urgente.</p>
+<p>Problemas elétricos são responsáveis por uma parcela significativa dos incêndios em edificações no Brasil. Segundo dados do Corpo de Bombeiros, <strong>cerca de 25% dos incêndios em residências</strong> têm origem em falhas na instalação elétrica. Saber identificar os sinais de alerta pode evitar tragédias e prejuízos financeiros. Confira o guia da <strong>WR Serviços</strong> sobre os principais sinais de que sua instalação elétrica precisa de manutenção urgente.</p>
 
 <h3>Sinal 1: Disjuntores Que Desarmam com Frequência</h3>
 
@@ -970,7 +970,7 @@ export const blogPosts: BlogPost[] = [
   <li>Verificação do aterramento (medição de resistência da malha de terra)</li>
 </ul>
 
-<p>A <strong>WSSJ Engenharia</strong> realiza diagnósticos e manutenção de instalações elétricas para residências, condomínios e empresas no Rio de Janeiro. Garantimos conformidade com a NBR 5410 e segurança para sua família e seus colaboradores.</p>
+<p>A <strong>WR Serviços</strong> realiza diagnósticos e manutenção de instalações elétricas para residências, condomínios e empresas no Rio de Janeiro. Garantimos conformidade com a NBR 5410 e segurança para sua família e seus colaboradores.</p>
 `,
   },
 
@@ -995,7 +995,7 @@ export const blogPosts: BlogPost[] = [
     content: `
 <h2>Manutenção Hidráulica: Como Prevenir Vazamentos e Infiltrações</h2>
 
-<p>Vazamentos e infiltrações estão entre os problemas mais frequentes e incômodos em imóveis residenciais e comerciais. No Rio de Janeiro, o clima quente e úmido potencializa os danos causados pela água, que pode comprometer estruturas, causar mofo e gerar desperdício significativo. Prevenir é muito mais barato do que remediar — e a <strong>WSSJ Engenharia</strong> explica como neste guia.</p>
+<p>Vazamentos e infiltrações estão entre os problemas mais frequentes e incômodos em imóveis residenciais e comerciais. No Rio de Janeiro, o clima quente e úmido potencializa os danos causados pela água, que pode comprometer estruturas, causar mofo e gerar desperdício significativo. Prevenir é muito mais barato do que remediar — e a <strong>WR Serviços</strong> explica como neste guia.</p>
 
 <h3>Pontos Críticos da Instalação Hidráulica</h3>
 
@@ -1105,7 +1105,7 @@ export const blogPosts: BlogPost[] = [
   <li>Qualquer intervenção que envolva a coluna de água ou esgoto do prédio</li>
 </ul>
 
-<p>A <strong>WSSJ Engenharia</strong> dispõe de equipe técnica e equipamentos para diagnóstico preciso de vazamentos e infiltrações no Rio de Janeiro, incluindo câmera de inspeção para tubulações e detector de umidade. Solicite uma avaliação para seu imóvel.</p>
+<p>A <strong>WR Serviços</strong> dispõe de equipe técnica e equipamentos para diagnóstico preciso de vazamentos e infiltrações no Rio de Janeiro, incluindo câmera de inspeção para tubulações e detector de umidade. Solicite uma avaliação para seu imóvel.</p>
 `,
   },
 
@@ -1130,7 +1130,7 @@ export const blogPosts: BlogPost[] = [
     content: `
 <h2>Quanto Custa a Manutenção Predial Mensal? Tabela de Referência</h2>
 
-<p>Uma das maiores dificuldades dos síndicos e administradores de condomínios no Rio de Janeiro é definir quanto reservar mensalmente para manutenção predial. Investir pouco resulta em deterioração do patrimônio; investir sem planejamento gera desperdício. A <strong>WSSJ Engenharia</strong> preparou esta tabela de referência para ajudar na elaboração do seu orçamento.</p>
+<p>Uma das maiores dificuldades dos síndicos e administradores de condomínios no Rio de Janeiro é definir quanto reservar mensalmente para manutenção predial. Investir pouco resulta em deterioração do patrimônio; investir sem planejamento gera desperdício. A <strong>WR Serviços</strong> preparou esta tabela de referência para ajudar na elaboração do seu orçamento.</p>
 
 <h3>Regra Geral: Quanto Reservar</h3>
 
@@ -1254,7 +1254,7 @@ export const blogPosts: BlogPost[] = [
 
 <p>Condomínios que negligenciam a manutenção preventiva acabam gastando muito mais com correções emergenciais. Dados do mercado indicam que para cada <strong>R$ 1,00 economizado</strong> em manutenção preventiva, o condomínio gasta <strong>R$ 5,00 a R$ 7,00</strong> em manutenção corretiva — sem contar a desvalorização do imóvel e o risco de acidentes.</p>
 
-<p>A <strong>WSSJ Engenharia</strong> oferece planos de manutenção predial sob medida para condomínios no Rio de Janeiro, com vistorias técnicas regulares e orçamento mensal fixo. Proteja o patrimônio do seu condomínio com gestão profissional de manutenção.</p>
+<p>A <strong>WR Serviços</strong> oferece planos de manutenção predial sob medida para condomínios no Rio de Janeiro, com vistorias técnicas regulares e orçamento mensal fixo. Proteja o patrimônio do seu condomínio com gestão profissional de manutenção.</p>
 `,
   },
 
@@ -1365,7 +1365,7 @@ export const blogPosts: BlogPost[] = [
 
 <p>No RJ, o steel frame vem sendo utilizado em casas na região de <strong>Vargem Grande, Recreio, Niterói e regiões serranas</strong> (Petrópolis, Teresópolis). Em áreas litorâneas, é fundamental especificar aço com galvanização reforçada (mínimo G90) para resistir à maresia.</p>
 
-<p>A <strong>WSSJ Engenharia</strong> projeta e executa construções em steel frame no Rio de Janeiro e região metropolitana. Consulte-nos para avaliar se o sistema é a melhor solução para o seu projeto.</p>
+<p>A <strong>WR Serviços</strong> projeta e executa construções em steel frame no Rio de Janeiro e região metropolitana. Consulte-nos para avaliar se o sistema é a melhor solução para o seu projeto.</p>
 `,
   },
 
@@ -1390,7 +1390,7 @@ export const blogPosts: BlogPost[] = [
     content: `
 <h2>Construção de Galpão: Etapas, Prazos e Quanto Custa</h2>
 
-<p>A construção de galpões é uma das demandas mais frequentes no segmento industrial e logístico do Rio de Janeiro. Seja para <strong>armazenamento, produção industrial, centro de distribuição ou comércio atacadista</strong>, o galpão exige um projeto técnico que considere cargas, fluxos operacionais e regulamentações específicas. A <strong>WSSJ Engenharia</strong> apresenta um guia completo para quem está planejando essa construção.</p>
+<p>A construção de galpões é uma das demandas mais frequentes no segmento industrial e logístico do Rio de Janeiro. Seja para <strong>armazenamento, produção industrial, centro de distribuição ou comércio atacadista</strong>, o galpão exige um projeto técnico que considere cargas, fluxos operacionais e regulamentações específicas. A <strong>WR Serviços</strong> apresenta um guia completo para quem está planejando essa construção.</p>
 
 <h3>Tipos de Galpão</h3>
 
@@ -1489,7 +1489,7 @@ export const blogPosts: BlogPost[] = [
 
 <p>Exemplo: um galpão de 1.000 m² em estrutura metálica completa, com escritório, banheiros, vestiários e área de docas, custa entre <strong>R$ 2.000.000 e R$ 3.500.000</strong> no Rio de Janeiro.</p>
 
-<p>A <strong>WSSJ Engenharia</strong> projeta e executa galpões industriais e comerciais no Rio de Janeiro e região metropolitana, com foco em prazo, qualidade e conformidade com todas as exigências legais. Solicite seu orçamento.</p>
+<p>A <strong>WR Serviços</strong> projeta e executa galpões industriais e comerciais no Rio de Janeiro e região metropolitana, com foco em prazo, qualidade e conformidade com todas as exigências legais. Solicite seu orçamento.</p>
 `,
   },
 
@@ -1514,7 +1514,7 @@ export const blogPosts: BlogPost[] = [
     content: `
 <h2>Laje de Concreto: Tipos, Vantagens e Qual Escolher</h2>
 
-<p>A laje é um dos elementos estruturais mais importantes de qualquer edificação. Ela distribui cargas, garante a rigidez da estrutura e define os limites entre pavimentos. Escolher o tipo certo de laje é uma decisão técnica que impacta o custo, o prazo e o desempenho da construção. Neste artigo, a <strong>WSSJ Engenharia</strong> explica os principais tipos de laje utilizados no mercado brasileiro.</p>
+<p>A laje é um dos elementos estruturais mais importantes de qualquer edificação. Ela distribui cargas, garante a rigidez da estrutura e define os limites entre pavimentos. Escolher o tipo certo de laje é uma decisão técnica que impacta o custo, o prazo e o desempenho da construção. Neste artigo, a <strong>WR Serviços</strong> explica os principais tipos de laje utilizados no mercado brasileiro.</p>
 
 <h3>1. Laje Maciça</h3>
 
@@ -1648,7 +1648,7 @@ export const blogPosts: BlogPost[] = [
 
 <p>A escolha do tipo de laje depende de fatores como vão a ser vencido, cargas atuantes, tipo de estrutura do edifício, prazo disponível e orçamento. Não existe "melhor laje" em termos absolutos — existe a <strong>laje mais adequada para cada projeto</strong>.</p>
 
-<p>A <strong>WSSJ Engenharia</strong> elabora projetos estruturais com dimensionamento otimizado de lajes, garantindo segurança, economia e desempenho para sua obra no Rio de Janeiro.</p>
+<p>A <strong>WR Serviços</strong> elabora projetos estruturais com dimensionamento otimizado de lajes, garantindo segurança, economia e desempenho para sua obra no Rio de Janeiro.</p>
 `,
   },
 
@@ -1673,7 +1673,7 @@ export const blogPosts: BlogPost[] = [
     content: `
 <h2>Como Planejar a Construção do Seu Imóvel do Zero</h2>
 
-<p>Construir o próprio imóvel é o sonho de muitos brasileiros — e também uma das decisões financeiras mais importantes da vida. Um bom planejamento é a diferença entre realizar esse sonho com tranquilidade ou viver um pesadelo de atrasos, estouros de orçamento e problemas técnicos. A <strong>WSSJ Engenharia</strong> apresenta o passo a passo completo para planejar sua construção no Rio de Janeiro.</p>
+<p>Construir o próprio imóvel é o sonho de muitos brasileiros — e também uma das decisões financeiras mais importantes da vida. Um bom planejamento é a diferença entre realizar esse sonho com tranquilidade ou viver um pesadelo de atrasos, estouros de orçamento e problemas técnicos. A <strong>WR Serviços</strong> apresenta o passo a passo completo para planejar sua construção no Rio de Janeiro.</p>
 
 <h3>Passo 1: Defina Seu Orçamento Real</h3>
 
@@ -1773,7 +1773,7 @@ export const blogPosts: BlogPost[] = [
   <li>Mantenha uma planilha de controle financeiro atualizada semanalmente.</li>
 </ul>
 
-<p>A <strong>WSSJ Engenharia</strong> oferece serviços completos de construção residencial no Rio de Janeiro, do projeto à entrega das chaves. Transforme seu projeto em realidade com segurança técnica e transparência.</p>
+<p>A <strong>WR Serviços</strong> oferece serviços completos de construção residencial no Rio de Janeiro, do projeto à entrega das chaves. Transforme seu projeto em realidade com segurança técnica e transparência.</p>
 `,
   },
 
@@ -1798,7 +1798,7 @@ export const blogPosts: BlogPost[] = [
     content: `
 <h2>Laudo Técnico Predial: Quando É Obrigatório e Quanto Custa</h2>
 
-<p>O laudo técnico predial é um documento elaborado por engenheiro civil ou arquiteto que atesta as condições de conservação, estabilidade e segurança de uma edificação. No Rio de Janeiro, a emissão desse laudo é obrigatória por lei para grande parte dos edifícios — e o descumprimento pode gerar multas pesadas e responsabilização civil. A <strong>WSSJ Engenharia</strong> explica tudo o que você precisa saber.</p>
+<p>O laudo técnico predial é um documento elaborado por engenheiro civil ou arquiteto que atesta as condições de conservação, estabilidade e segurança de uma edificação. No Rio de Janeiro, a emissão desse laudo é obrigatória por lei para grande parte dos edifícios — e o descumprimento pode gerar multas pesadas e responsabilização civil. A <strong>WR Serviços</strong> explica tudo o que você precisa saber.</p>
 
 <h3>Quando o Laudo Técnico É Obrigatório</h3>
 
@@ -1899,7 +1899,7 @@ export const blogPosts: BlogPost[] = [
   <li>Desvalorização do imóvel</li>
 </ul>
 
-<p>A <strong>WSSJ Engenharia</strong> emite laudos técnicos prediais para condomínios e empresas no Rio de Janeiro, com profissionais registrados no CREA-RJ e experiência em edificações de todos os portes. Regularize a situação do seu edifício — solicite um orçamento.</p>
+<p>A <strong>WR Serviços</strong> emite laudos técnicos prediais para condomínios e empresas no Rio de Janeiro, com profissionais registrados no CREA-RJ e experiência em edificações de todos os portes. Regularize a situação do seu edifício — solicite um orçamento.</p>
 `,
   },
 
@@ -1924,7 +1924,7 @@ export const blogPosts: BlogPost[] = [
     content: `
 <h2>Vistoria Técnica de Imóvel: O Que É Analisado e Para Que Serve</h2>
 
-<p>A vistoria técnica é uma inspeção detalhada realizada por engenheiro civil ou arquiteto para avaliar as condições físicas, estruturais e de funcionamento de um imóvel. Diferente de uma "olhada" superficial, a vistoria técnica segue critérios metodológicos e resulta em um <strong>relatório documentado</strong> com diagnóstico e recomendações. A <strong>WSSJ Engenharia</strong> explica quando você precisa desse serviço e o que esperar dele.</p>
+<p>A vistoria técnica é uma inspeção detalhada realizada por engenheiro civil ou arquiteto para avaliar as condições físicas, estruturais e de funcionamento de um imóvel. Diferente de uma "olhada" superficial, a vistoria técnica segue critérios metodológicos e resulta em um <strong>relatório documentado</strong> com diagnóstico e recomendações. A <strong>WR Serviços</strong> explica quando você precisa desse serviço e o que esperar dele.</p>
 
 <h3>Quando a Vistoria Técnica É Necessária</h3>
 
@@ -2024,7 +2024,7 @@ export const blogPosts: BlogPost[] = [
   <li><strong>Edifício completo (áreas comuns):</strong> R$ 5.000 a R$ 20.000</li>
 </ul>
 
-<p>A <strong>WSSJ Engenharia</strong> realiza vistorias técnicas em imóveis residenciais, comerciais e condomínios no Rio de Janeiro, com relatório completo e ART. Proteja seu investimento — solicite uma vistoria antes de tomar decisões importantes sobre seu patrimônio.</p>
+<p>A <strong>WR Serviços</strong> realiza vistorias técnicas em imóveis residenciais, comerciais e condomínios no Rio de Janeiro, com relatório completo e ART. Proteja seu investimento — solicite uma vistoria antes de tomar decisões importantes sobre seu patrimônio.</p>
 `,
   },
 
@@ -2049,7 +2049,7 @@ export const blogPosts: BlogPost[] = [
     content: `
 <h2>Como Escolher uma Empresa de Engenharia Civil Confiável</h2>
 
-<p>Contratar a empresa de engenharia errada pode transformar sua obra em um pesadelo — atrasos intermináveis, custos que disparam, serviços mal executados e, no pior cenário, problemas estruturais que colocam vidas em risco. Neste guia, a <strong>WSSJ Engenharia</strong> apresenta os critérios objetivos para escolher uma empresa de engenharia civil confiável no Rio de Janeiro.</p>
+<p>Contratar a empresa de engenharia errada pode transformar sua obra em um pesadelo — atrasos intermináveis, custos que disparam, serviços mal executados e, no pior cenário, problemas estruturais que colocam vidas em risco. Neste guia, a <strong>WR Serviços</strong> apresenta os critérios objetivos para escolher uma empresa de engenharia civil confiável no Rio de Janeiro.</p>
 
 <h3>1. Verifique o Registro no CREA</h3>
 
@@ -2133,7 +2133,7 @@ export const blogPosts: BlogPost[] = [
   <li>Conformidade com as Normas Regulamentadoras (NRs) do Ministério do Trabalho</li>
 </ul>
 
-<p>A <strong>WSSJ Engenharia</strong> atende todos os critérios listados neste artigo: registro ativo no CREA-RJ, portfólio de obras executadas, contratos detalhados, equipe qualificada e compromisso com prazos e qualidade. Solicite um orçamento e conheça nossa forma de trabalhar.</p>
+<p>A <strong>WR Serviços</strong> atende todos os critérios listados neste artigo: registro ativo no CREA-RJ, portfólio de obras executadas, contratos detalhados, equipe qualificada e compromisso com prazos e qualidade. Solicite um orçamento e conheça nossa forma de trabalhar.</p>
 `,
   },
 
@@ -2158,7 +2158,7 @@ export const blogPosts: BlogPost[] = [
     content: `
 <h2>Perguntas Frequentes Sobre Obras e Reformas no Rio de Janeiro</h2>
 
-<p>Ao longo de anos atuando em obras e reformas no Rio de Janeiro, a <strong>WSSJ Engenharia</strong> recebe diversas perguntas recorrentes de clientes. Reunimos as mais frequentes neste artigo para ajudar você a tomar decisões informadas sobre seu projeto.</p>
+<p>Ao longo de anos atuando em obras e reformas no Rio de Janeiro, a <strong>WR Serviços</strong> recebe diversas perguntas recorrentes de clientes. Reunimos as mais frequentes neste artigo para ajudar você a tomar decisões informadas sobre seu projeto.</p>
 
 <h3>Licenças e Legislação</h3>
 
@@ -2218,7 +2218,7 @@ export const blogPosts: BlogPost[] = [
 <p><strong>Preciso de engenheiro para obra pequena?</strong></p>
 <p>Para obras muito simples (pintura, troca de piso sem alteração de layout), não há obrigatoriedade legal na maioria dos casos. Porém, qualquer intervenção que envolva estrutura, elétrica, hidráulica ou que esteja em condomínio exige responsável técnico. Na dúvida, consulte sempre — uma consulta inicial com engenheiro custa pouco e pode evitar problemas sérios.</p>
 
-<p>Tem mais dúvidas? A equipe da <strong>WSSJ Engenharia</strong> está à disposição para esclarecer suas questões e ajudar no planejamento do seu projeto no Rio de Janeiro. Entre em contato para uma consulta.</p>
+<p>Tem mais dúvidas? A equipe da <strong>WR Serviços</strong> está à disposição para esclarecer suas questões e ajudar no planejamento do seu projeto no Rio de Janeiro. Entre em contato para uma consulta.</p>
 `,
   },
 ];

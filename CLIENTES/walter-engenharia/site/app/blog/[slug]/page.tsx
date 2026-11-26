@@ -71,7 +71,7 @@ export default async function BlogPostPage({
               textTransform: "uppercase",
               letterSpacing: "0.08em",
               color: "var(--accent)",
-              background: "rgba(232,113,43,.12)",
+              background: "rgba(229,161,0,.12)",
               padding: "6px 16px",
               borderRadius: "var(--radius-full)",
               marginBottom: 20,
@@ -125,7 +125,7 @@ export default async function BlogPostPage({
             Precisa de ajuda profissional?
           </h2>
           <p style={{ color: "var(--text-muted)", marginBottom: 24, maxWidth: 520, margin: "0 auto 24px" }}>
-            A WSSJ Engenharia conta com equipe técnica qualificada e engenheiro
+            A WR Serviços conta com equipe técnica qualificada e engenheiro
             responsável. Solicite um orçamento sem compromisso pelo WhatsApp.
           </p>
           <a

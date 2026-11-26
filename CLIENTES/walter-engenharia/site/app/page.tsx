@@ -73,89 +73,132 @@ export default function HomePage() {
 
   return (
     <>
-      {/* ═══ HERO ═══════════════════════════════════════ */}
+      {/* ═══ HERO — vídeo de fundo impactante ═══════════ */}
       <section
-        className="section"
-        style={{ background: "var(--navy)", color: "var(--white)" }}
+        style={{
+          position: "relative",
+          minHeight: "100vh",
+          display: "flex",
+          alignItems: "center",
+          justifyContent: "center",
+          overflow: "hidden",
+          background: "#000",
+          marginTop: "calc(-1 * var(--header-h, 72px))",
+        }}
       >
-        <div className="container" style={{ textAlign: "center" }}>
-          <p className="eyebrow" style={{ justifyContent: "center" }}>
-            WSSJ Engenharia
-          </p>
+        {/* Vídeo de fundo — mais visível */}
+        <video
+          autoPlay muted loop playsInline
+          style={{
+            position: "absolute",
+            inset: 0,
+            width: "100%",
+            height: "100%",
+            objectFit: "cover",
+            opacity: 0.65,
+          }}
+        >
+          <source src="/assets/hero-bg.mp4" type="video/mp4" />
+        </video>
 
-          <h1
-            style={{
-              fontSize: "clamp(2rem, 5vw, 3.25rem)",
-              fontWeight: 800,
-              lineHeight: 1.15,
-              marginTop: 24,
-              maxWidth: 800,
-              marginLeft: "auto",
-              marginRight: "auto",
-            }}
-          >
+        {/* Overlay gradiente sutil */}
+        <div style={{
+          position: "absolute",
+          inset: 0,
+          background: "linear-gradient(180deg, rgba(0,0,0,0.7) 0%, rgba(0,0,0,0.35) 50%, rgba(0,0,0,0.8) 100%)",
+        }} />
+
+        {/* Conteúdo centralizado */}
+        <div className="animate-fade-up" style={{
+          position: "relative",
+          zIndex: 1,
+          maxWidth: 960,
+          margin: "0 auto",
+          padding: "140px 24px 100px",
+          textAlign: "center",
+          color: "var(--white)",
+        }}>
+          {/* Logo */}
+          <div className="animate-scale-in" style={{ marginBottom: 40 }}>
+            <img
+              src="/brand/logo.png"
+              alt="WR Serviços"
+              style={{ height: 120, width: "auto", margin: "0 auto", display: "block" }}
+            />
+          </div>
+
+          <h1 className="animate-fade-up-delay" style={{
+            fontSize: "clamp(2rem, 4.5vw, 3.25rem)",
+            fontWeight: 800,
+            lineHeight: 1.15,
+            maxWidth: 850,
+            margin: "0 auto 28px",
+          }}>
             Engenharia Civil, Reformas e Manutenção no Rio de Janeiro
           </h1>
 
-          <p
-            style={{
-              fontSize: "1.125rem",
-              color: "rgba(255,255,255,0.75)",
-              maxWidth: 620,
-              margin: "24px auto 0",
-              lineHeight: 1.7,
-            }}
-          >
-            Mais de 5 anos de experiência, 25+ serviços especializados e
-            credencial CREA. Atendemos todo o Rio de Janeiro e Região
-            Metropolitana com qualidade técnica e transparência.
+          <p className="animate-fade-up-delay2" style={{
+            fontSize: "1.1rem",
+            color: "rgba(255,255,255,0.75)",
+            maxWidth: 620,
+            margin: "0 auto 44px",
+            lineHeight: 1.75,
+          }}>
+            Mais de 5 anos construindo, reformando e mantendo patrimônios
+            em todo o Rio de Janeiro. Credencial CREA, 25+ serviços e
+            compromisso com qualidade técnica.
           </p>
 
-          <div
-            style={{
-              display: "flex",
-              gap: 16,
-              justifyContent: "center",
-              flexWrap: "wrap",
-              marginTop: 40,
-            }}
-          >
-            <a href={WA_LINK} target="_blank" rel="noopener" className="btn-primary">
-              Solicitar Orçamento
+          <div className="animate-fade-up-delay3" style={{
+            display: "flex",
+            gap: 16,
+            justifyContent: "center",
+            flexWrap: "wrap",
+          }}>
+            <a href={WA_LINK} target="_blank" rel="noopener" className="btn-primary"
+              style={{ fontSize: "0.9375rem", padding: "18px 48px" }}>
+              Solicitar Orçamento Grátis
             </a>
-            <a href="#servicos" className="btn-outline">
+            <a href="#servicos" className="btn-outline"
+              style={{ color: "var(--white)", borderColor: "rgba(255,255,255,0.3)", fontSize: "0.9375rem", padding: "17px 40px" }}>
               Nossos Serviços
             </a>
           </div>
+        </div>
 
-          {/* Trust bar */}
-          <div
-            style={{
-              display: "flex",
-              justifyContent: "center",
-              flexWrap: "wrap",
-              gap: "12px 32px",
-              marginTop: 56,
-              paddingTop: 32,
-              borderTop: "1px solid rgba(255,255,255,0.12)",
-              fontSize: "0.875rem",
-              color: "rgba(255,255,255,0.6)",
-              fontWeight: 500,
-            }}
-          >
-            <span>CREA Registrado</span>
-            <span>·</span>
-            <span>5+ Anos</span>
-            <span>·</span>
-            <span>60+ Bairros</span>
-            <span>·</span>
-            <span>Atendemos Todo RJ</span>
+        {/* Trust bar — no fundo do hero */}
+        <div style={{
+          position: "absolute",
+          bottom: 0,
+          left: 0,
+          right: 0,
+          zIndex: 1,
+          borderTop: "1px solid rgba(255,255,255,0.1)",
+          padding: "20px 24px",
+          background: "rgba(0,0,0,0.4)",
+          backdropFilter: "blur(8px)",
+        }}>
+          <div style={{
+            display: "flex",
+            justifyContent: "center",
+            flexWrap: "wrap",
+            gap: "12px 40px",
+            fontSize: "0.8125rem",
+            color: "rgba(255,255,255,0.6)",
+            fontWeight: 500,
+          }}>
+            {["CREA Registrado", "5+ Anos de Experiência", "25+ Serviços", "60+ Bairros Atendidos"].map((item, i) => (
+              <span key={item} style={{ display: "flex", alignItems: "center", gap: 8 }}>
+                {i > 0 && <span style={{ color: "rgba(255,255,255,0.2)" }}>·</span>}
+                {item}
+              </span>
+            ))}
           </div>
         </div>
       </section>
 
       {/* ═══ SERVIÇOS ═══════════════════════════════════ */}
-      <section id="servicos" className="section" style={{ background: "var(--concrete)" }}>
+      <section id="servicos" className="section reveal" style={{ background: "var(--concrete)" }}>
         <div className="container">
           <div style={{ textAlign: "center", marginBottom: 56 }}>
             <p className="eyebrow" style={{ justifyContent: "center" }}>
@@ -175,6 +218,7 @@ export default function HomePage() {
           </div>
 
           <div
+            className="stagger-children"
             style={{
               display: "grid",
               gridTemplateColumns: "repeat(auto-fill, minmax(280px, 1fr))",
@@ -187,7 +231,7 @@ export default function HomePage() {
                 <Link
                   key={category}
                   href={`/servicos/${service.slug}`}
-                  className="card"
+                  className="card card-hover"
                   style={{ textDecoration: "none", color: "inherit" }}
                 >
                   <span style={{ fontSize: "2.5rem" }}>{meta.icon}</span>
@@ -237,7 +281,7 @@ export default function HomePage() {
 
       {/* ═══ NÚMEROS ════════════════════════════════════ */}
       <section
-        className="section"
+        className="section reveal"
         style={{ background: "var(--navy)", color: "var(--white)" }}
       >
         <div className="container">
@@ -283,7 +327,7 @@ export default function HomePage() {
       </section>
 
       {/* ═══ REGIÕES ════════════════════════════════════ */}
-      <section className="section">
+      <section className="section reveal">
         <div className="container">
           <div style={{ textAlign: "center", marginBottom: 56 }}>
             <p className="eyebrow" style={{ justifyContent: "center" }}>
@@ -357,8 +401,8 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* ═══ POR QUE A WSSJ ════════════════════════════ */}
-      <section className="section" style={{ background: "var(--concrete)" }}>
+      {/* ═══ POR QUE A WR SERVIÇOS ═══════════════════════ */}
+      <section className="section reveal" style={{ background: "var(--concrete)" }}>
         <div className="container">
           <div style={{ textAlign: "center", marginBottom: 56 }}>
             <p className="eyebrow" style={{ justifyContent: "center" }}>
@@ -372,7 +416,7 @@ export default function HomePage() {
                 marginTop: 12,
               }}
             >
-              Por Que a WSSJ
+              Por Que a WR Serviços
             </h2>
             <hr className="rule" style={{ margin: "16px auto 0" }} />
           </div>
@@ -435,7 +479,7 @@ export default function HomePage() {
       </section>
 
       {/* ═══ BLOG PREVIEW ══════════════════════════════ */}
-      <section className="section">
+      <section className="section reveal">
         <div className="container">
           <div style={{ textAlign: "center", marginBottom: 56 }}>
             <p className="eyebrow" style={{ justifyContent: "center" }}>
@@ -525,7 +569,7 @@ export default function HomePage() {
 
       {/* ═══ CTA FINAL ═════════════════════════════════ */}
       <section
-        className="section"
+        className="section reveal"
         style={{
           background: "var(--steel)",
           color: "var(--white)",

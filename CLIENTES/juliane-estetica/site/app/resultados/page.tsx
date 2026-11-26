@@ -132,9 +132,7 @@ export default function ResultadosPage() {
             para você nas nossas unidades em Barra da Tijuca e Bangu.
           </p>
           <a
-            href="https://wa.me/5521992469772?text=Olá! Vi os resultados no site e gostaria de agendar uma avaliação."
-            target="_blank"
-            rel="noopener noreferrer"
+            href="/quiz"
             className="btn-primary mt-8"
             style={{
               background: "var(--white)",

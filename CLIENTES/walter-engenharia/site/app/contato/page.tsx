@@ -3,7 +3,7 @@ import { Metadata } from "next";
 export const metadata: Metadata = {
   title: "Contato",
   description:
-    "Entre em contato com a WSSJ Engenharia. Solicite orçamento para construção, reformas e manutenção no Rio de Janeiro pelo WhatsApp, e-mail ou formulário.",
+    "Entre em contato com a WR Serviços. Solicite orçamento para construção, reformas e manutenção no Rio de Janeiro pelo WhatsApp, e-mail ou formulário.",
 };
 
 const COVERAGE = [
@@ -143,12 +143,12 @@ export default function ContatoPage() {
                   Instagram
                 </h3>
                 <a
-                  href="https://instagram.com/wssjengenharia"
+                  href="https://instagram.com/wrservicos"
                   target="_blank"
                   rel="noopener noreferrer"
                   style={{ color: "var(--accent)", fontWeight: 600, textDecoration: "none", fontSize: "1.0625rem" }}
                 >
-                  @wssjengenharia
+                  @wrservicos
                 </a>
               </div>
 

@@ -23,7 +23,7 @@ export async function generateMetadata({
 
   return {
     title: region.title,
-    description: `${region.name}: serviços de engenharia civil, reformas e manutenção. ${region.neighborhoods.length} bairros atendidos. WSSJ Engenharia — CREA registrado.`,
+    description: `${region.name}: serviços de engenharia civil, reformas e manutenção. ${region.neighborhoods.length} bairros atendidos. WR Serviços — CREA registrado.`,
   };
 }
 

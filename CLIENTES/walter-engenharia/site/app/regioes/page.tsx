@@ -5,7 +5,7 @@ import { REGIONS } from "../content/regions";
 export const metadata: Metadata = {
   title: "Regiões de Atendimento",
   description:
-    "A WSSJ Engenharia atende 12 regiões do Rio de Janeiro e Região Metropolitana: Zona Sul, Barra, Tijuca, Centro, Niterói, Baixada Fluminense e mais. Veja bairros atendidos e solicite orçamento.",
+    "A WR Serviços atende 12 regiões do Rio de Janeiro e Região Metropolitana: Zona Sul, Barra, Tijuca, Centro, Niterói, Baixada Fluminense e mais. Veja bairros atendidos e solicite orçamento.",
 };
 
 export default function RegioesPage() {

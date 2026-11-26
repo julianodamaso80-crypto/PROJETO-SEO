@@ -128,14 +128,9 @@ export default function ProcedimentosPage() {
             A avaliacao e personalizada e sem compromisso. Descubra o melhor
             protocolo para voce.
           </p>
-          <a
-            href="https://wa.me/5521992469772"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="btn-primary mt-8"
-          >
+          <Link href="/quiz" className="btn-primary mt-8">
             Agendar pelo WhatsApp
-          </a>
+          </Link>
         </div>
       </section>
     </>

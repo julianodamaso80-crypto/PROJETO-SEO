@@ -287,12 +287,7 @@ export default function SobrePage() {
             Venha conhecer a JS Estetica Avancada pessoalmente. A avaliacao
             e personalizada e sem compromisso.
           </p>
-          <a
-            href="https://wa.me/5521992469772"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="btn-primary mt-8"
-          >
+          <a href="/quiz" className="btn-primary mt-8">
             Agendar pelo WhatsApp
           </a>
         </div>
